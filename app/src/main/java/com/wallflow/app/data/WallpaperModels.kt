@@ -44,6 +44,24 @@ data class WallpaperItem(
 object BuiltInWallpapers {
     val items: List<WallpaperItem> = listOf(
         WallpaperItem(
+            id = "blue_pen_sketch",
+            title = "Blue Pen Sketch",
+            category = WallpaperCategory.GALLERY,
+            source = WallpaperSource.DrawableRes(R.drawable.wall_blue_pen_sketch)
+        ),
+        WallpaperItem(
+            id = "blue_jacket_look",
+            title = "Blue Jacket Look",
+            category = WallpaperCategory.GALLERY,
+            source = WallpaperSource.DrawableRes(R.drawable.wall_portrait_blue_1)
+        ),
+        WallpaperItem(
+            id = "smiling_portrait",
+            title = "Smiling Portrait",
+            category = WallpaperCategory.GALLERY,
+            source = WallpaperSource.DrawableRes(R.drawable.wall_portrait_blue_2)
+        ),
+        WallpaperItem(
             id = "starlight_dream",
             title = "Starlight Dream",
             category = WallpaperCategory.ANIME,
