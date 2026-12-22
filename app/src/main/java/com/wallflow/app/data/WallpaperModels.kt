@@ -1,5 +1,7 @@
 package com.wallflow.app.data
 
+import com.wallflow.app.R
+
 enum class WallpaperTarget(val label: String) {
     BOTH("Both Screens"),
     HOME("Home Screen"),
@@ -8,6 +10,7 @@ enum class WallpaperTarget(val label: String) {
 
 enum class WallpaperCategory(val label: String) {
     ALL("All"),
+    ANIME("Anime"),
     NATURE("Nature"),
     AMOLED("AMOLED"),
     ABSTRACT("Abstract"),
@@ -27,6 +30,7 @@ enum class WallpaperInterval(val minutes: Long, val label: String) {
 
 sealed interface WallpaperSource {
     data class BuiltIn(val styleKey: String, val colors: List<Long>) : WallpaperSource
+    data class DrawableRes(val resId: Int) : WallpaperSource
     data class LocalUri(val uriString: String) : WallpaperSource
 }
 
@@ -39,6 +43,12 @@ data class WallpaperItem(
 
 object BuiltInWallpapers {
     val items: List<WallpaperItem> = listOf(
+        WallpaperItem(
+            id = "starlight_dream",
+            title = "Starlight Dream",
+            category = WallpaperCategory.ANIME,
+            source = WallpaperSource.DrawableRes(R.drawable.wall_starlight_girl)
+        ),
         WallpaperItem(
             id = "misty_ridge",
             title = "Misty Ridge Dawn",

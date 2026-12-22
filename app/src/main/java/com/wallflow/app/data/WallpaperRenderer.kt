@@ -29,8 +29,22 @@ object WallpaperRenderer {
     ): Bitmap? {
         return when (val src = item.source) {
             is WallpaperSource.BuiltIn -> renderBuiltIn(src, width, height, item.id.hashCode())
+            is WallpaperSource.DrawableRes -> decodeResource(context, src.resId, width, height)
             is WallpaperSource.LocalUri -> decodeUri(context, Uri.parse(src.uriString), width, height)
         }
+    }
+
+    private fun decodeResource(context: Context, resId: Int, reqW: Int, reqH: Int): Bitmap? {
+        return runCatching {
+            val bounds = BitmapFactory.Options().apply { inJustDecodeBounds = true }
+            BitmapFactory.decodeResource(context.resources, resId, bounds)
+            var sample = 1
+            while ((bounds.outWidth / sample) > reqW * 2 || (bounds.outHeight / sample) > reqH * 2) {
+                sample *= 2
+            }
+            val opts = BitmapFactory.Options().apply { inSampleSize = sample }
+            BitmapFactory.decodeResource(context.resources, resId, opts)
+        }.getOrNull()
     }
 
     private fun decodeUri(context: Context, uri: Uri, reqW: Int, reqH: Int): Bitmap? {
