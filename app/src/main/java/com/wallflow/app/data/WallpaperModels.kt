@@ -68,6 +68,84 @@ object BuiltInWallpapers {
             source = WallpaperSource.DrawableRes(R.drawable.wall_starlight_girl)
         ),
         WallpaperItem(
+            id = "blue_moon_peak",
+            title = "Blue Moon Peak",
+            category = WallpaperCategory.AMOLED,
+            source = WallpaperSource.DrawableRes(R.drawable.wall_blue_moon_peak)
+        ),
+        WallpaperItem(
+            id = "white_blossom_valley",
+            title = "White Blossom Valley",
+            category = WallpaperCategory.AMOLED,
+            source = WallpaperSource.DrawableRes(R.drawable.wall_white_blossom)
+        ),
+        WallpaperItem(
+            id = "shadow_grin",
+            title = "Shadow Grin",
+            category = WallpaperCategory.AMOLED,
+            source = WallpaperSource.DrawableRes(R.drawable.wall_shadow_grin)
+        ),
+        WallpaperItem(
+            id = "obsidian_rose",
+            title = "Obsidian Rose",
+            category = WallpaperCategory.AMOLED,
+            source = WallpaperSource.DrawableRes(R.drawable.wall_obsidian_rose)
+        ),
+        WallpaperItem(
+            id = "event_horizon",
+            title = "Event Horizon",
+            category = WallpaperCategory.SPACE,
+            source = WallpaperSource.DrawableRes(R.drawable.wall_event_horizon)
+        ),
+        WallpaperItem(
+            id = "violet_shooting_star",
+            title = "Violet Shooting Star",
+            category = WallpaperCategory.SPACE,
+            source = WallpaperSource.DrawableRes(R.drawable.wall_violet_star)
+        ),
+        WallpaperItem(
+            id = "zen_pine_sunrise",
+            title = "Zen Pine Sunrise",
+            category = WallpaperCategory.ABSTRACT,
+            source = WallpaperSource.DrawableRes(R.drawable.wall_zen_pine)
+        ),
+        WallpaperItem(
+            id = "floral_monarch_skull",
+            title = "Floral Monarch Skull",
+            category = WallpaperCategory.ABSTRACT,
+            source = WallpaperSource.DrawableRes(R.drawable.wall_floral_skull)
+        ),
+        WallpaperItem(
+            id = "moody_mt_fuji",
+            title = "Moody Mt. Fuji",
+            category = WallpaperCategory.NATURE,
+            source = WallpaperSource.DrawableRes(R.drawable.wall_moody_fuji)
+        ),
+        WallpaperItem(
+            id = "crimson_alpine_peaks",
+            title = "Crimson Alpine Peaks",
+            category = WallpaperCategory.NATURE,
+            source = WallpaperSource.DrawableRes(R.drawable.wall_crimson_peaks)
+        ),
+        WallpaperItem(
+            id = "misty_forest_road",
+            title = "Misty Forest Road",
+            category = WallpaperCategory.NATURE,
+            source = WallpaperSource.DrawableRes(R.drawable.wall_misty_road)
+        ),
+        WallpaperItem(
+            id = "forest_stag",
+            title = "Forest Stag",
+            category = WallpaperCategory.NATURE,
+            source = WallpaperSource.DrawableRes(R.drawable.wall_forest_stag)
+        ),
+        WallpaperItem(
+            id = "midnight_streetlamp",
+            title = "Midnight Streetlamp",
+            category = WallpaperCategory.NATURE,
+            source = WallpaperSource.DrawableRes(R.drawable.wall_midnight_lamp)
+        ),
+        WallpaperItem(
             id = "misty_ridge",
             title = "Misty Ridge Dawn",
             category = WallpaperCategory.NATURE,
