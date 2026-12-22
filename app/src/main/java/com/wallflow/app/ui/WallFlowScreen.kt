@@ -144,7 +144,7 @@ fun WallFlowScreen() {
             TopAppBar(
                 title = {
                     Column {
-                        Text("WallFlow", fontWeight = FontWeight.Bold)
+                        Text("Prince Wallpaper", fontWeight = FontWeight.Bold)
                         Text(
                             text = if (state.autoEnabled) "Auto-Change Active" else "Wallpaper Changer",
                             style = MaterialTheme.typography.labelSmall,
